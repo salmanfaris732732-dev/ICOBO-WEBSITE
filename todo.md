@@ -1,0 +1,313 @@
+# Project TODO
+
+- [x] Homepage with full Icobo Group branding and sections
+- [x] Products & Services page
+- [x] Platform page (Icobo Flow)
+- [x] Upgrade to web-db-user template (server, database, auth)
+- [x] Resolve upgrade conflicts (preserve custom Home.tsx)
+- [x] Metal Prices API - server-side tRPC router fetching from Yahoo Finance Data API
+- [x] Metal Prices API - sequential fetching with retry logic for reliability
+- [x] Metal Prices API - 5-minute server-side caching to reduce API calls
+- [x] Metal Prices frontend page with sparkline charts, category filters, and live data
+- [x] Navigation links to Metal Prices page (navbar + footer)
+- [x] Vitest tests for metalPrices router (5 tests covering success, failure, empty data)
+- [x] Add Coal to Products & Services page
+- [x] Add Thermal Coal to Products & Services page
+- [x] Add Sponge Iron to Products & Services page
+- [x] Add Pig Iron to Products & Services page
+- [x] Add Metallurgical Coal to Products & Services page
+- [x] Add Iron Ore Pellets to Products & Services page
+- [x] Add Coal (API2) price to Metal Prices page
+- [x] Switch metal prices to LME branding with exchange labels showing "LME"
+- [x] Rebrand Metal Prices page as "LME Metal Prices"
+- [x] Convert Copper price from USD/lb to USD/MT (LME convention)
+- [x] Update all navigation links from "Metal Prices" to "LME Prices"
+- [x] Add proper LME disclaimer with link to lme.com
+- [x] Add LME reference labels for each metal (lmeRef field)
+- [x] Remove Nickel/Lead/Tin ETN entries (showed ETN share prices, not actual LME metal prices)
+- [x] Update vitest tests for LME-branded 10-metal structure (6 tests passing)
+- [x] Change Muhammed Fairoos title from "Proprietor & Managing Director" to "Co-Founder & Managing Director"
+- [x] Add UAE phone number +971526263107 to the website (contact section, footer, etc.)
+- [x] Add real product photos for all 10 product categories on Products page (CDN hosted)
+- [x] Currency Exchange Rates - API to fetch live USD exchange rates for major trading countries
+- [x] Currency Exchange Rates - Frontend display with country flags (CNY, IDR, INR, EUR, ZAR, PLN, TRY, RUB, BDT, JPY, GBP, AED, etc.)
+- [x] Regional Metal Market Insights - Metal prices by region (India, Europe, China, Korea, Japan, UAE)
+- [x] Regional Metal Market Insights - Show local prices for Ingot, Billet, HMS, Rebar, P-DRI in local currencies
+- [x] About Us page - About Icobo section
+- [x] About Us page - Board of Directors section
+- [x] About Us page - Human Capital section
+- [x] About Us page - Our Vision section
+- [x] About Us page - Our Platform section
+- [x] About Us page - Safety section
+- [x] Update navigation to include About Us and new market data sections
+- [x] Fix About Us sub-navigation tabs overlapping on mobile (no spacing between names)
+- [x] Fix Market Data tabs spacing on mobile
+- [x] Fix Icobo logo in navbar - make it clearer and more visible on mobile
+- [x] Create Careers page with hero banner, company culture, job openings, and application info
+- [x] Add Careers link to navigation menus across all pages
+- [x] Create Gallery page with event-based layout and BMRA Annual Dinner feature
+- [x] Add Gallery link to navigation menus across all pages
+- [x] Update Muhammed Anas Ampalapalli title to CFO & Engineering Strategy Lead and description
+- [x] Change Muhammed Riyas location from UAE to Saudi Arabia
+- [x] Change career job locations: 1 UK, 1 USA, 2 UAE
+- [x] Change Anfas email to anfas.icobogroup@gmail.com in contact section
+- [x] Change BMRA dinner date from December to November 2025 in Gallery
+- [x] Revamp Products page with category-based structure (Metal Scrap section with grades)
+- [x] Add all metal scrap product images (Aluminium, Copper, Stainless Steel, etc.)
+- [x] Expand all metal scrap grades with complete listings from reference images
+- [x] Add Ferrous Steel Scrap section (HMS 1, HMS 2, Shredded Steel, etc.)
+- [x] Expand Stainless Steel with 304, 316, 430, 201, 410, 18/8 and other grades
+- [x] Expand Bronze with Crown Wheels, Phosphor Bronze, Gunmetal, Manganese Bronze, Silicon Bronze, Tin Bronze
+- [x] Add expanded Copper grades with ISRI codes (Barley/Millberry, Berry, Birch/Cliff, Candy, Clove, Cobra, etc.)
+- [x] Add expanded Cable grades (Automotive Looms, Druid, Droid, Clean Pyro, PVC Pyro, XLPE, etc.)
+- [x] Add expanded Lead grades with ISRI codes (Radio, Rink, Lead, Pewter, Solder Joints, Batteries)
+- [x] Add expanded Motors grades (Starters/Alternators, Electric Motors, Sealed Units, Mixed Motors)
+- [x] Add expanded Zinc grades with ISRI codes (Saves, Screen, Clean Zinc Sheet, Diecast Zinc, Zinc Anodes)
+- [x] Fix Products page: Replace all low-quality scrap images with high-quality professional photos
+- [x] Fix Products page: Remove white bars/gaps on images (object-fit issue)
+- [x] Fix Products page: Fix Stainless Steel card layout bug (text overlapping from previous card)
+- [x] Fix Products page: Ensure all images fill their containers properly with no white space
+- [x] Replace old Gmail emails (icobogroup@gmail.com, salmanfaris.icobogroup@gmail.com, anfas.icobogroup@gmail.com) with new @icobogroup.com domain emails
+- [x] Use info@icobogroup.com and sales@icobogroup.com as primary contact emails across the site
+- [x] Update Contact page, footer, homepage, and all other email references
+- [x] Improve hero headline for stronger first impression (what Icobo does, who you serve, why different)
+- [x] Add Supplier & Buyer entry CTA buttons (Become a Supplier / Source Materials from Icobo)
+- [x] Add "Why Choose Icobo" trust-building section (global sourcing, reliable supply, quality, pricing, partnerships)
+- [x] Add Business Divisions section (Icobo Scrap, Recycling, Metals, Logistics, Commodities) to look like a group company
+- [x] Add Trust & Professional Signals section (certifications, compliance, sustainability, ESG/circular economy)
+- [x] Enhance Global Presence section with region highlights (Europe, Middle East, Asia, Africa)
+- [x] Add industry trust indicators / partner logos section
+- [x] Add animated counter stats for key metrics
+- [x] Add testimonials or case study quotes section
+- [x] Fix mobile: Trust indicators bar (50+ Countries, 6 Continents, etc.) getting cut off/overlapping on mobile
+- [x] Fix mobile: Stats bar section cramped and text cut off on mobile
+- [x] Redesign hero trust indicators bar for international-standard quality on mobile
+- [x] Redesign stats bar section for cleaner, more professional mobile layout
+- [x] Add organic background images to About section (industrial/metal processing)
+- [x] Add organic background images to Business Divisions section (shipping port/industrial yard)
+- [x] Add organic background images to Why Choose Icobo section (global logistics/containers)
+- [x] Add organic background images to Vision & Mission section (sustainable green industry)
+- [x] Add organic background images to Our Core Values section (teamwork/industrial workers)
+- [x] Add organic background images to Our Services section (metal warehouse/commodity storage)
+- [x] Add organic background images to Team/Leadership section (modern office/corporate)
+- [x] Add organic background images to Sustainability section (green recycling)
+- [x] Add organic background images to Testimonials section (world map/global trade)
+- [x] Add organic background images to Trust & Professional Signals section (quality control)
+- [x] Redesign hero tagline banner ("GLOBAL PLATFORM FOR SCRAP...") - replace big green box with elegant, professional design
+- [x] Add Global Offices section to homepage (Dubai HQ, Kerala India, Tamil Nadu India, Singapore, UK, USA)
+- [x] Update footer with global office locations
+- [x] Fix mobile spacing between hero CTA buttons, trust badges, stats bar, and About section
+- [x] Add floating WhatsApp button visible on all pages with sales number
+- [x] Add "Request a Quote" modal form on Products page for each metal category
+- [x] Update testimonials with realistic industry-specific quotes from different regions
+- [x] Redesign About section: Make image much bigger (full-width) instead of small
+- [x] Redesign About section: Add auto-rotating image carousel with 4-5 industrial images
+- [x] Redesign About section: Add smooth fade/slide animation like international company websites
+- [x] Redesign About section: Remove excess empty dark space above and below
+- [x] Replace carousel slide 02 (copper bins) with more organic/original image
+- [x] Replace carousel slide 04 (shipping port) with more organic/original image
+- [x] Add new sustainability/green energy/green world nature image to carousel
+- [x] Add "Request a Quote" button to all product category sections on Products & Services page
+- [x] Remove generic AI-looking green icon-in-box pattern from Hero stats bar
+- [x] Remove generic AI-looking green icon-in-box pattern from About section feature cards
+- [x] Remove generic AI-looking green icon-in-box pattern from Business Divisions section
+- [x] Remove generic AI-looking green icon-in-box pattern from Core Values section
+- [x] Remove generic AI-looking green icon-in-box pattern from Services/What We Do section
+- [x] Remove generic AI-looking green icon-in-box pattern from Industries We Serve section
+- [x] Remove generic AI-looking green icon-in-box pattern from Become a Supplier / Source Materials CTAs
+- [x] Replace all with organic, professional, hand-crafted design that feels human-made
+- [x] Create professional favicon for Icobo Group (512x512 PNG, ICO, Apple Touch Icon)
+- [x] Configure favicon in index.html with all required meta tags for browser tabs, Google, bookmarks
+- [x] Add web manifest (site.webmanifest) for PWA / Add to Home Screen support
+- [x] Add structured data (JSON-LD) Organization schema for Google rich results
+- [x] Create sitemap.xml with all website pages for Google indexing
+- [x] Create robots.txt with sitemap reference for SEO crawlability
+- [x] Validate structured data (JSON-LD) with Google Rich Results Test
+- [x] Create branded Open Graph social sharing image (1200x630px) for LinkedIn/WhatsApp/Facebook
+- [x] Add OG image meta tags to index.html for all social platforms
+- [x] Set up Google Analytics (GA4) tracking integration (ready - add Measurement ID in Settings > Secrets)
+- [x] Provide Google Search Console sitemap submission instructions
+- [x] SEO Fix: Add meta keywords tag to homepage
+- [x] SEO Fix: Optimize title to 30-60 characters (currently 11)
+- [x] SEO Fix: Shorten meta description to 50-160 characters (currently 269)
+- [x] SEO Fix: Add alt text to all 10 images missing it
+- [x] SEO Fix: Reduce meta keywords from 12 to 7 focused keywords
+- [x] Add Google Search Console verification HTML file (googlea7f31e2f4d12da7a.html)
+- [x] Add Google Search Console verification meta tag to index.html
+- [x] Add page-specific SEO title and description to Products & Services page
+- [x] Add page-specific SEO title and description to Market Data page
+- [x] Add page-specific SEO title and description to LME Prices page
+- [x] Add page-specific SEO title and description to About Us page
+- [x] Add page-specific SEO title and description to Platform page
+- [x] Add page-specific SEO title and description to Gallery page
+- [x] Add page-specific SEO title and description to Careers page
+- [x] Create Blog/Market Insights section with 5 articles at /insights
+- [x] Add Insights route to App.tsx and all page navbars
+- [x] Add /insights to sitemap.xml
+- [x] Add Insights link to Home.tsx footer Quick Links
+- [x] Prompt user to add GA4 Measurement ID in Settings > Secrets (user can update later)
+- [x] Verify sitemap submission instructions are available (sitemap.xml already created)
+- [x] Add newsletter signup form to Insights page CTA section with DB storage and owner notification
+- [x] Add LinkedIn link (https://www.linkedin.com/company/icobo-group/) to all pages
+- [x] Add Instagram link (https://www.instagram.com/icobogroup) to all pages
+- [x] Add social media icons to homepage footer (LinkedIn, Instagram, WhatsApp)
+- [x] Add social media icons to all 9 page footers
+- [x] Add social media follow buttons to homepage team section
+- [x] Add social media follow buttons to Gallery BMRA section
+- [x] Add social media follow buttons to Blog CTA section
+- [x] Add social media follow buttons to Products footer section
+- [x] Prepared for future Facebook and X account additions (commented constants ready)
+- [x] Create Investors & Investment Relations page with 10 comprehensive sections
+- [x] Add Investment Highlights section (6 reasons with real market data)
+- [x] Add Company Factsheet section (12 key facts in 2-column grid)
+- [x] Add Market Opportunity section with sourced data ($682B+ market, 6-7% CAGR)
+- [x] Add Growth Strategy 3-phase roadmap (Foundation, Scale, Leadership)
+- [x] Add ESG & Sustainability section (4 pillars: Circular, Environmental, Sourcing, Social)
+- [x] Add Corporate Governance section with leadership profiles
+- [x] Add Publications & Resources download section
+- [x] Add Investor Contact form with inquiry types and scheduling
+- [x] Add Investor FAQ section (8 expandable questions)
+- [x] Add Investors route to App.tsx and all 10 page navbars
+- [x] Add /investors to sitemap.xml with 0.9 priority
+- [x] Add Investors link to Home.tsx footer Quick Links
+- [x] Change founding year from 2024 to 2019 on Investors page factsheet
+- [x] Add Facebook link (https://www.facebook.com/share/18fnyF9PPJ/) to all 10 pages (footers, social sections, CTA areas)
+- [x] Fix Investors page quote section text cutoff — increased min-height, added proper padding, responsive text sizing
+- [x] Redesign homepage hero section — remove AI-template feel, create premium/organic look
+- [x] Reduce hero text, use powerful single headline with better typography
+- [x] Improve hero background treatment — lighter, more cinematic overlay
+- [x] Redesign CTA buttons to feel premium and confident
+- [x] Remove generic tagline badge from hero
+- [x] Polish overall homepage sections for consistency with new premium style
+- [x] Fix JAFZA listed as association — it's the HQ, not an industry association
+- [x] Audit entire homepage for similar content/factual errors
+- [x] Improve overall homepage quality to match Glencore/Trafigura standards
+- [x] Review other pages for similar errors
+- [x] Add cinematic video loop to homepage hero (steel foundry video from Pexels)
+- [x] Add scrolling LME market ticker strip below stats bar on homepage
+- [x] Redesign About Us page with premium editorial treatment (serif typography, values strip, editorial leadership)
+- [x] Redesign Products page with premium editorial treatment (cinematic hero, unified navbar/footer, refined grid)
+- [x] Brighten overall site — too dark and monotonous, needs more light and contrast
+- [x] Add light/white background sections to break up dark monotony on homepage
+- [x] Improve stats bar visibility and contrast
+- [x] Brighten hero section — let more light through the video overlay
+- [x] Alternate section backgrounds (dark/light) for visual rhythm
+- [x] Apply consistent light treatment across all pages
+- [x] Fix Testimonials section excessive white space/padding on mobile
+- [x] Replace watermarked Alamy scrap yard carousel image with clean alternative
+- [x] Fix SEO: shorten meta description from 198 chars to under 160 chars
+- [x] Create sitemap.xml with all website pages for Google Search Console
+- [x] Update robots.txt to reference the sitemap (already configured)
+- [x] Add canonical URLs (www.icobogroup.com) to all pages for SEO
+- [x] Add unique meta descriptions to all inner pages (About, Products, Investors, Market Data, Prices, Insights, Gallery, Careers, Platform)
+- [x] Provide URL Inspection guidance for Google Search Console
+- [x] Add Bitumen as a new product to the Products section with high-quality image
+- [x] AUDIT: Fix product categories count from 9 to 10 on Homepage stats bar
+- [x] AUDIT: Fix product categories count from 9 to 10 on Careers page
+- [x] AUDIT: Fix product categories stat from 14 to 11 on Products page
+- [x] AUDIT: Fix product categories stat from 9+ to 10+ on About page
+- [x] AUDIT: Fix LME Prices page navbar — add missing About Us, Market Data, Insights links
+
+## ICOBO FLOW PLATFORM BUILD
+- [x] Design platform database schema (commodities, suppliers, buyers, orders, RFQs, documents, inventory, chat)
+- [x] Push database migrations (15 tables created)
+- [x] Build platform DashboardLayout with sidebar navigation (all modules)
+- [x] Build platform design system (dark enterprise theme, Icobo branding)
+- [x] Build role-based access (admin, manager, procurement, sales, supplier, buyer)
+- [x] Build AI Command Center dashboard (KPIs, activity feed, market alerts, AI insights)
+- [x] Build AI Market Intelligence module (price forecasting, trend analysis, news sentiment)
+- [x] Build AI-Powered Procurement module (RFQ management, supplier matching, price comparison)
+- [x] Build Order & Trade Management module (order tracking, shipments, contracts)
+- [x] Build AI Document Processing module (upload docs, AI extraction)
+- [x] Build AI Chatbot Assistant (Icobo AI contextual business assistant)
+- [x] Build Inventory & Demand Forecasting module
+- [x] Build Analytics & Reporting module (AI-generated reports, charts, PDF export)
+- [x] Build Supplier & Buyer external portal
+- [x] Comprehensive testing and polish
+- [x] Fix: Connect "Explore Platform" button on /platform page to /app (actual AI dashboard)
+- [x] Fix: Connect "Request Access" button on /platform page to /app
+- [x] Fix: Connect homepage "Launch Platform" hero button to /app
+
+## GOD-MODE WEBSITE TRANSFORMATION (BlackRock meets Palantir meets Glencore)
+
+- [x] Homepage God-Mode rebrand: new headline "The Intelligence Behind the Global Earth. AI-Routed Virgin Ores & Premium Circular Alloys."
+- [x] Homepage hero: Replace stock photos with dark-mode animated glowing global map with pulsing hub nodes (JAFZA, Houston, Qingdao) and AI routing lines
+- [x] Add "Client Portal Login" button to top-right navbar
+- [x] Three Pillars Architecture section: OmniWorks (Digital Matrix), SmartCycle (Circular Muscle), Mantle (Virgin Extraction)
+- [x] Interactive Resource Slider: blend between Virgin Ore and Recycled Scrap with live ESG counter and estimated price
+- [x] Transform Sustainability into "ESG & Carbon Compliance" with CBAM sales pitch
+- [x] Overall visual upgrade: sovereign-level futuristic dark-mode design throughout
+
+## ORGANIC PREMIUM REDESIGN (Tesla/Glencore/BHP/Rio Tinto level)
+
+- [x] Remove AI-generated aesthetic: monospace fonts, "OmniWorks AI Engine Active" badge, pulsing dots, hacker vibes
+- [x] Redesign hero: clean, confident, editorial — real photography with white space
+- [x] Use premium typography: simple, bold, no code fonts — like Glencore/BHP
+- [x] Three Pillars: present cleanly without tech-startup card styling
+- [x] Resource Slider: simplify to feel like a premium tool, not a hacker dashboard
+- [x] ESG section: editorial, clean, confident — not dark-mode matrix
+- [x] Overall: organic, human, big-company feel throughout
+
+## ADDITIONAL IMPROVEMENTS
+
+- [x] Add hero video background (cinematic molten metal/shipping loop)
+- [x] Add "Trusted By" section with industry partner logos
+- [x] Create OmniWorks dedicated landing page
+- [x] Create SmartCycle dedicated landing page
+- [x] Create Mantle dedicated landing page
+- [x] Register new routes and update navigation
+
+## FIX WEBSITE INCONSISTENCIES (Unified Design)
+
+- [x] Fix dual navigation menu problem (menu changes depending on page - old pages have old nav)
+- [x] Rebuild Products page to match new homepage design language
+- [x] Replace stock photos with original visuals throughout
+- [x] Ensure all pages share same navbar, footer, and design tokens
+- [x] Fix pages that revert to old dark-mode design (Products, About, etc.)
+- [x] Ensure consistent experience across homepage, products, divisions, platform
+
+## CAREERS BACKEND + MULTI-LANGUAGE + PLATFORM FIX
+
+- [x] Fix Platform page not visible/accessible on the website
+- [x] Build Careers application form backend (store applications in DB)
+- [x] Send owner notification when new career application is submitted
+- [x] Add multi-language support (Arabic, Hindi, Chinese) with language switcher
+
+## PREMIUM HERO REDESIGN + FULL AUDIT
+
+- [x] Remove static "GLOBAL MATERIALS & CIRCULAR SUPPLY" tagline badge from hero
+- [x] Add premium text reveal animations (words fade in, slide up, typewriter effect)
+- [x] Add subtle background animations (gradient shifts, particle effects)
+- [x] Make hero feel like BlackRock/Glencore/BHP level - clean, confident, powerful
+- [x] Full website audit - check all pages for errors, broken links, design inconsistencies
+- [x] Fix all identified issues across the website
+
+## PREMIUM COLOR PALETTE + HERO FIX + VIDEO SHOWREEL
+
+- [x] Remove particle network animation from hero (dots/lines look cheap)
+- [x] Fix SCROLL text overlapping buttons on mobile
+- [x] Clean up hero section for premium feel
+- [x] Design rich premium color palette (earth tones, copper, deep navy, forest green)
+- [x] Apply color palette to homepage sections (alternating backgrounds)
+- [x] Apply color palette to Products, About, Investors, Platform pages
+- [x] Apply color palette to Blog, Careers, Gallery, division pages
+- [x] Add video showreel section to homepage (factory operations, shipping, team)
+- [x] Fix any remaining errors across the website
+
+## BRAND VIDEO + PARTNER LOGOS + CUSTOM DOMAIN
+
+- [x] Generate professional 30-60 second brand video showreel (factory, shipping, molten metal, global trade)
+- [x] Create/source client/partner logos for Trusted By section (shipping lines, associations, trade orgs)
+- [x] Integrate brand video into the video showreel section on homepage
+- [x] Add partner logos to the Trusted By section with smooth scroll animation
+- [ ] Confirm custom domain (icobogroup.com) is connected and working
+
+## REAL COMPANY MEDIA INTEGRATION
+
+- [x] Integrate real company photos into About section (replaced placeholder)
+- [x] Add real company videos to Video Showreel (3 videos: SmartCycle sorting, CoreGrid Hub, Recycling Ops)
+- [x] Add real images to Three Pillars division cards on homepage
+- [x] Add hero images and operations videos to OmniWorks page
+- [x] Add hero images and operations videos to SmartCycle page
+- [x] Add hero images and operations gallery to Mantle page
+- [x] Add operations photos to Gallery page

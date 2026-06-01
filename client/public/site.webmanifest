@@ -1,0 +1,26 @@
+{
+  "name": "Icobo Group — Global Materials & Circular Supply Company",
+  "short_name": "Icobo Group",
+  "description": "Global materials and circular supply company. We procure and supply metals, recycled materials, industrial chemicals, ores, and raw materials to industries across 6 continents.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A1628",
+  "theme_color": "#0A1628",
+  "icons": [
+    {
+      "src": "https://d2xsxph8kpxj0f.cloudfront.net/88309412/UhaFfajtD9x56mZeKaM5xh/favicon-192x192_1181632b.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://d2xsxph8kpxj0f.cloudfront.net/88309412/UhaFfajtD9x56mZeKaM5xh/favicon-512x512_368b032d.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "industrial"],
+  "lang": "en",
+  "dir": "ltr"
+}

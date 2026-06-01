@@ -1,0 +1,12 @@
+# Icobo Group - www.icobogroup.com
+# Global Materials & Circular Supply Company
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.icobogroup.com/sitemap.xml
+
+# Disallow admin/API routes
+Disallow: /api/
+Disallow: /platform
